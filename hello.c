@@ -16,7 +16,7 @@ ctrl + l          # clear terminal
 %s                # string
 %i                # int 32 bits
 %li               # lang "long int" 64 bits
-
+%p                # pointer
 %f                # flout
 %?                # double
 
